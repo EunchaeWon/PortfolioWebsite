@@ -1,6 +1,5 @@
 import Image from "next/image";
 import { MonitorStatic } from "@/components/MonitorStatic";
-import { DelayedPrismScan } from "@/components/DelayedPrismScan";
 import { CatCursor } from "@/components/CatCursor";
 import { CassetteLibrary } from "@/components/CassetteLibrary";
 import { AboutDecorations } from "@/components/AboutDecorations";
@@ -47,7 +46,6 @@ export default function Home() {
         <section className="hero" id="top">
           <span className="home-edge-fade" aria-hidden="true" />
           <HomeCrtNoise />
-          <DelayedPrismScan />
           <div className="hero-device-stage" aria-label="Portfolio preview inside a retro computer monitor">
             <div className="monitor-device-zoom">
               <Image

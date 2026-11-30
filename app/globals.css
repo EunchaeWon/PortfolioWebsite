@@ -1760,7 +1760,7 @@ button, summary { color: inherit; font: inherit; }
   filter: grayscale(0.1) saturate(0.82) contrast(1.22) brightness(0.84);
   opacity: 0.9;
   pointer-events: none;
-  animation: home-crt-noise 1500ms steps(2, end) infinite;
+  animation: home-crt-noise 2s steps(2, end) infinite;
   /* Cache a raster texture; only composite its transform/opacity each frame. */
   contain: paint;
   will-change: transform, opacity;
