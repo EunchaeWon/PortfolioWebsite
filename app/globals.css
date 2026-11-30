@@ -813,6 +813,11 @@ button, summary { color: inherit; font: inherit; }
   opacity: 0.68;
   animation: projects-crt-scan 16s linear infinite;
 }
+#projects.projects-section::before,
+#projects.projects-section::after {
+  /* Keep the grain and scanline artwork, with a static project-page backdrop. */
+  animation: none;
+}
 .projects-section > .section-intro,
 .projects-section > .projects-list { position: relative; z-index: 2; }
 .projects-section .section-intro { color: #dcecff; text-shadow: 0 0 10px rgba(105, 157, 255, 0.24); }
