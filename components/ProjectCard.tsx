@@ -46,7 +46,7 @@ export function ProjectCard({ project, index, idPrefix = "", interactiveGallery 
             fill
             sizes="(max-width: 900px) 100vw, 62vw"
             priority={index === 0}
-            loading={index === 0 ? undefined : "eager"}
+            loading={index === 0 ? undefined : "lazy"}
             unoptimized
           />
           {project.slug !== "cycle" && <><Image
@@ -55,7 +55,7 @@ export function ProjectCard({ project, index, idPrefix = "", interactiveGallery 
             alt={project.gameplayAlt}
             fill
             sizes="(max-width: 900px) 100vw, 62vw"
-            loading="eager"
+            loading="lazy"
             unoptimized
           />
           </>}

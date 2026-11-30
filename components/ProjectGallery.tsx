@@ -5,6 +5,9 @@ import Image from "next/image";
 import { createPortal } from "react-dom";
 import { useEffect, useRef, useState } from "react";
 import type { ProjectGalleryItem } from "@/data/projects";
+import previewManifest from "@/data/galleryPreviews.json";
+
+const previewSources: Record<string, string> = previewManifest;
 
 type ProjectGalleryProps = {
   projectTitle: string;
@@ -74,11 +77,11 @@ export function ProjectGallery({
               >
                 <span className="project-gallery-image">
                   <Image
-                    src={item.src}
+                    src={previewSources[item.src] ?? item.src}
                     alt={item.alt}
                     fill
                     sizes="(max-width: 680px) 92vw, (max-width: 1100px) 44vw, 28vw"
-                    loading="eager"
+                    loading="lazy"
                     unoptimized
                   />
                 </span>
@@ -87,11 +90,11 @@ export function ProjectGallery({
             ) : (
               <div className="project-gallery-image">
                 <Image
-                  src={item.src}
+                  src={previewSources[item.src] ?? item.src}
                   alt={item.alt}
                   fill
                   sizes="(max-width: 680px) 92vw, (max-width: 1100px) 44vw, 28vw"
-                  loading="eager"
+                  loading="lazy"
                   unoptimized
                 />
               </div>

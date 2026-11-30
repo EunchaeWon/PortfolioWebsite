@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 
-/** Pauses the expensive texture repaint whenever its section leaves the viewport. */
+/** Composite cached noise only while its section and the browser tab are visible. */
 export function HomeCrtNoise() {
   const elementRef = useRef<HTMLSpanElement>(null);
   const [isVisible, setIsVisible] = useState(false);
@@ -11,13 +11,19 @@ export function HomeCrtNoise() {
     const element = elementRef.current;
     if (!element) return;
 
-    const observer = new IntersectionObserver(
-      ([entry]) => setIsVisible(entry.isIntersecting),
-      { rootMargin: "10% 0px" },
-    );
+    let intersects = false;
+    const updateVisibility = () => setIsVisible(intersects && document.visibilityState === "visible");
+    const observer = new IntersectionObserver(([entry]) => {
+      intersects = entry.isIntersecting;
+      updateVisibility();
+    });
 
     observer.observe(element);
-    return () => observer.disconnect();
+    document.addEventListener("visibilitychange", updateVisibility);
+    return () => {
+      observer.disconnect();
+      document.removeEventListener("visibilitychange", updateVisibility);
+    };
   }, []);
 
   return (

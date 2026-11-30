@@ -1568,11 +1568,11 @@ button, summary { color: inherit; font: inherit; }
   100% { opacity: 0.9; background-position: 87px 61px, 2px 0, -3px 3px, 3px 1px, 0 0; transform: translate3d(-1px, 0, 0) scale(1.005); filter: contrast(2) brightness(0.96); }
 }
 @keyframes home-crt-noise {
-  0% { opacity: 0.76; background-position: 0 0, 0 0; transform: translate3d(0, 0, 0) scale(1.002); }
-  25% { opacity: 0.88; background-position: 43px -67px, 0 1px; transform: translate3d(-1px, 1px, 0) scale(1.004); }
-  50% { opacity: 0.8; background-position: -61px 31px, 0 -1px; transform: translate3d(1px, -1px, 0) scale(1.003); }
-  75% { opacity: 0.92; background-position: 91px 13px, 0 1px; transform: translate3d(0, 1px, 0) scale(1.005); }
-  100% { opacity: 0.82; background-position: 67px 51px, 0 0; transform: translate3d(-1px, 0, 0) scale(1.003); }
+  0% { opacity: 0.76; transform: translate3d(0, 0, 0) scale(1.002); }
+  25% { opacity: 0.88; transform: translate3d(-1px, 1px, 0) scale(1.004); }
+  50% { opacity: 0.8; transform: translate3d(1px, -1px, 0) scale(1.003); }
+  75% { opacity: 0.92; transform: translate3d(0, 1px, 0) scale(1.005); }
+  100% { opacity: 0.82; transform: translate3d(-1px, 0, 0) scale(1.003); }
 }
 @keyframes home-prism-drift {
   from { background-position: 12% 50%; transform: translate3d(-1.5%, 0, 0); }
@@ -1755,14 +1755,17 @@ button, summary { color: inherit; font: inherit; }
   background:
     repeating-linear-gradient(0deg, rgba(225, 236, 242, 0.11) 0 1px, rgba(31, 39, 45, 0.04) 1px 2px, transparent 2px 5px),
     linear-gradient(rgba(62, 98, 137, 0.82), rgba(62, 98, 137, 0.82)),
-    var(--crt-noise-texture, url("/textures/tv-static-no-signal.svg")) 0 0 / 2560px 2560px repeat;
+    url("/textures/tv-static-no-signal.webp") 0 0 / 2560px 2560px repeat;
   background-blend-mode: soft-light, screen, normal;
   filter: grayscale(0.1) saturate(0.82) contrast(1.22) brightness(0.84);
   opacity: 0.9;
   pointer-events: none;
   animation: home-crt-noise 1500ms steps(2, end) infinite;
+  /* Cache a raster texture; only composite its transform/opacity each frame. */
+  contain: paint;
+  will-change: transform, opacity;
 }
-.home-crt-noise.is-paused { animation-play-state: paused; }
+.home-crt-noise.is-paused { animation-play-state: paused; will-change: auto; }
 .home-crt-noise::after {
   position: absolute;
   inset: -8%;
