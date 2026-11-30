@@ -15,19 +15,22 @@ const links = {
   github: "https://github.com/EunchaeWon",
   itch: "https://eunchaewon.itch.io",
   email: "mailto:artiwon821@gmail.com",
+  linkedin: "https://www.linkedin.com/in/eunchae-won-03b713256/",
 };
 
 const skills = [
   "Unreal Engine 5",
   "Unity",
-  "C++",
-  "Blueprints",
-  "C#",
+  "C++ (supplementary project use)",
+  "Blueprints / Animation Blueprints",
+  "C# (Unity projects)",
   "Blender",
   "ZBrush",
   "Substance 3D Painter",
   "MetaHuman",
   "Motion Capture",
+  "IK / Control Rig",
+  "Shader Graph / Unreal Materials",
 ];
 
 export default function Home() {
@@ -146,15 +149,71 @@ export default function Home() {
           </Reveal>
           <Reveal className="about-copy">
             <p className="about-lead">
-              I&apos;m Eunchae Won, a solo game developer and digital artist making
+              I&apos;m Eunchae Won, a Berlin-based independent game developer and digital artist making
               playable works about choice, transformation, memory, and the body.
             </p>
             <p className="about-practice">
               Since 2021, I have combined gameplay programming with original 3D
               characters, animation, and physical interfaces. Working in Unity and
               Unreal Engine, I take projects from concept and prototype to playable
-              experiences—connecting artistic ideas with technical implementation.
+              experiences, connecting artistic ideas with technical implementation.
             </p>
+            <p className="about-practice">
+              I have independently released two games in Early Access: Swan in Lake,
+              followed by Nowhere, Now Here. My practice spans original character and
+              creature art, sculpting, texturing, rigging, animation, environments,
+              and interactive systems. I am based in Berlin and open to relocation.
+            </p>
+
+            <section className="education-block" aria-labelledby="experience-title">
+              <div className="education-heading">
+                <p className="eyebrow" id="experience-title">Experience / Practice</p>
+                <span aria-hidden="true">03 records</span>
+              </div>
+              <div className="education-list">
+                <article>
+                  <span className="education-index">01</span>
+                  <div>
+                    <h3>Independent Game Developer &amp; 3D Artist</h3>
+                    <p>Original games, animation, and interactive media</p>
+                    <small>2021-present · Unity/C# and Unreal Engine Blueprints with supplementary C++ · Two Early Access releases</small>
+                  </div>
+                </article>
+                <article>
+                  <span className="education-index">02</span>
+                  <div>
+                    <h3>3D Design &amp; Game Development Intern</h3>
+                    <p>BigSmallGame · Osijek, Croatia</p>
+                    <small>Sep-Dec 2024 · Independently took responsibility for a 3D game project in a small studio, developing it to the pre-release stage and incorporating team feedback.</small>
+                  </div>
+                </article>
+                <article>
+                  <span className="education-index">03</span>
+                  <div>
+                    <h3>Art Teaching</h3>
+                    <p>Atelier SongGok / Art Academy C&amp;C · Seoul</p>
+                    <small>2016-2020 · Drawing, painting, visual communication, and individual feedback</small>
+                  </div>
+                </article>
+              </div>
+            </section>
+
+            <section className="education-block" aria-labelledby="award-title">
+              <div className="education-heading">
+                <p className="eyebrow" id="award-title">Recognition / Animation</p>
+                <span aria-hidden="true">2025</span>
+              </div>
+              <div className="education-list">
+                <article>
+                  <span className="education-index">01</span>
+                  <div>
+                    <h3>Best Animation Award</h3>
+                    <p>Kraken International Film Festival · Autumn 2025</p>
+                    <small>Faces within the Wheel · Diplom film assembled from recorded gameplay of my own game · <a href="https://www.krakenfilmfest.com/autumn-2025-winners" target="_blank" rel="noreferrer">Official festival listing ↗</a></small>
+                  </div>
+                </article>
+              </div>
+            </section>
 
             <section className="education-block" aria-labelledby="education-title">
               <div className="education-heading">
@@ -165,9 +224,9 @@ export default function Home() {
                 <article>
                   <span className="education-index">01</span>
                   <div>
-                    <h3>Diploma in Media Art</h3>
+                    <h3>Diplom in Media Art</h3>
                     <p>Staatliche Hochschule für Gestaltung Karlsruhe (HfG Karlsruhe)</p>
-                    <small>Karlsruhe, Germany · Sep 2021–Sep 2025 · Final grade 1.7 (Very good)</small>
+                    <small>Karlsruhe, Germany · Nov 2021-Sep 2025 · Final result: sehr gut (very good), average 1.5</small>
                   </div>
                 </article>
                 <article>
@@ -175,10 +234,17 @@ export default function Home() {
                   <div>
                     <h3>Bachelor of Fine Art</h3>
                     <p>Kookmin University</p>
-                    <small>Seoul, South Korea · Mar 2014–Feb 2019</small>
+                    <small>Seoul, South Korea · Mar 2014-Feb 2019</small>
                   </div>
                 </article>
               </div>
+            </section>
+
+            <section className="education-block" aria-labelledby="languages-title">
+              <div className="education-heading">
+                <p className="eyebrow" id="languages-title">Languages / Communication</p>
+              </div>
+              <p>Korean (native) · English (advanced) · Deutsch (TestDaF-Zertifikat, B2)</p>
             </section>
 
             <section className="about-contact-card" id="contact" aria-labelledby="about-contact-title">
@@ -195,6 +261,9 @@ export default function Home() {
                 </a>
                 <a href={links.itch} target="_blank" rel="noreferrer">
                   <span>itch.io</span><strong>eunchaewon.itch.io</strong><i aria-hidden="true">↗</i>
+                </a>
+                <a href={links.linkedin} target="_blank" rel="noreferrer">
+                  <span>LinkedIn</span><strong>Eunchae Won</strong><i aria-hidden="true">↗</i>
                 </a>
                 <a href="https://eunchaewonarts.com/nowhere-now-here/privacy.html">
                   <span>Privacy</span><strong>Privacy &amp; Data Policy</strong><i aria-hidden="true">↗</i>
@@ -214,7 +283,7 @@ export default function Home() {
               />
               <div className="radio-portfolio-display" aria-hidden="true">
                 <span>TOOLS</span>
-                <strong>UE5 · UNITY · C++</strong>
+                <strong>UE5 · UNITY · 3D</strong>
               </div>
             </div>
             <p className="eyebrow">Main technologies</p>
@@ -233,7 +302,7 @@ export default function Home() {
 
       <footer>
         <span>© 2026 Eunchae Won</span>
-        <span>Designed for play · Built with Next.js</span>
+        <span>Designed for play · Website developed with AI assistance</span>
         <a href="/nowhere-now-here/privacy.html">Game privacy policy</a>
         <a href="#top">Back to top ↑</a>
       </footer>

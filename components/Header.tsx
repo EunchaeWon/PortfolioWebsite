@@ -11,6 +11,7 @@ type HeaderProps = {
 
 const internalLinks = [
   { label: "Projects", href: "/projects" },
+  { label: "Art Archive", href: "/archive" },
   { label: "View World", href: "/world" },
   { label: "About", href: "/#about" },
   { label: "Contact", href: "/#contact" },

@@ -3,7 +3,7 @@ import { ProjectGallery } from "@/components/ProjectGallery";
 export function SamsaraProject() {
   return (
     <section className="selected-studies" id="samsara" aria-labelledby="samsara-title">
-      <p className="eyebrow">New project / In development · 2026–present</p>
+      <p className="eyebrow">New project / In development · 2026-present</p>
       <h2 id="samsara-title">SAMSARA</h2>
       <article className="study-card samsara-concept-card">
         <div className="study-content">
@@ -22,10 +22,10 @@ export function SamsaraProject() {
           </p>
           <ul className="feature-list">
             <li>Current work: game and narrative design, system proposals, and visual exploration</li>
-            <li>Next prototype goal: one body, one realm, and a complete birth–life–death–return loop</li>
+            <li>Next prototype goal: one body, one realm, and a complete birth-life-death-return loop</li>
             <li>Engine and final visual format undecided; no playable build yet</li>
           </ul>
-          <small>AI-assisted concept illustrations under creator direction—not gameplay screenshots or finished assets.</small>
+          <small>AI-assisted concept illustrations under creator direction - not gameplay screenshots or finished assets.</small>
         </div>
         <ProjectGallery projectTitle="SAMSARA" projectSlug="samsara" interactive items={[
           {

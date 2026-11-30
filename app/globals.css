@@ -2067,6 +2067,9 @@ button, summary { color: inherit; font: inherit; }
 .project-video-trigger.project-image-video-trigger:focus-visible { outline: 3px solid #c9fff0; outline-offset: -4px; }
 .studies-jump { display: inline-block; margin: 0 0 2rem; color: var(--acid); }
 .selected-studies { position: relative; z-index: 2; margin-top: clamp(3rem, 6vw, 6rem); }
+.art-archive-page .project-gallery { --card-accent: var(--sky); }
+.art-archive-page .project-gallery-image img { object-fit: contain; }
+.art-archive-page .selected-studies > p:not(.eyebrow) { max-width: 75ch; font-size: 1rem; line-height: 1.65; margin-bottom: 1.5rem; }
 .selected-studies h2 { font-family: "VT323", monospace; font-size: clamp(2rem, 4vw, 4rem); margin: 0 0 1.5rem; }
 .selected-studies-grid { display: grid; gap: 1.5rem; }
 .study-card { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: center; min-width: 0; background: #101b29; color: #e0eeee; border: 1px solid #467c79; }

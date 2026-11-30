@@ -69,7 +69,7 @@ const projectCatalog: Project[] = [
   {
     slug: "nowhere-now-here",
     title: "Nowhere, Now Here",
-    releaseLabel: "Early Access (Beta) · Available now on mobile & PC",
+    releaseLabel: "Second independent Early Access release · Mobile & PC",
     accessNote: "Early Access password: 0821",
     playableUrl: "https://eunchaewon.itch.io/nowhere-now-here",
     videoUrl: "https://youtu.be/5C9cZQTGOJE",
@@ -90,8 +90,8 @@ const projectCatalog: Project[] = [
     shortDescription:
       "An atmospheric cat game about small needs, quiet rooms, and the uncanny feeling that someone is about to arrive.",
     overview: [
-      "Built in Unreal Engine 5, the work turns a cat's ordinary needs—waking, eating, exploring, and searching for an exit—into a sequence of small narrative interactions. The domestic setting gradually shifts from familiar to uncanny as the player follows those needs.",
-      "The project is developed through an end-to-end original 3D pipeline: ZBrush sculpting and optimization, Substance 3D Painter textures, MetaHuman costume fitting, modular room assets, and gameplay logic authored in C++ and Blueprints.",
+      "Built in Unreal Engine 5, the work turns a cat's ordinary needs - waking, eating, exploring, and searching for an exit - into a sequence of small narrative interactions. The domestic setting gradually shifts from familiar to uncanny as the player follows those needs.",
+      "The project is developed through an end-to-end original 3D pipeline: ZBrush sculpting and optimization, Substance 3D Painter textures, MetaHuman costume fitting, modular room assets, and gameplay logic in Blueprints with supplementary C++.",
     ],
     thumbnail: "/projects/gallery/nowhere-beta-menu.png",
     thumbnailAlt: "Nowhere, Now Here main menu with an orange cat beside a candle",
@@ -111,20 +111,20 @@ const projectCatalog: Project[] = [
     role: "Solo developer & 3D artist",
     keyFeatures: [
       "Cat-led environmental interactions and daily-needs loop",
-      "Custom C++ and Blueprint gameplay systems",
+      "Blueprint gameplay systems with supplementary C++",
       "Original character, costume, texture, and environment pipeline",
     ],
     breakdown: {
       challenge: "Turn a cat's ordinary needs into a readable gameplay loop while letting a familiar home gradually become uncanny.",
       whatIBuilt: "A cat-led exploration game with original characters, costumes, modular rooms, environmental interactions, and a developing narrative progression.",
-      technicalImplementation: "Unreal Engine 5 gameplay systems in C++ and Blueprints, supported by Blender and ZBrush modeling, Substance 3D Painter textures, MetaHuman costume fitting, and performance-aware asset preparation.",
-      result: "Released in Early Access (Beta) for mobile and PC on itch.io. The game remains in active development, bringing its original characters, gameplay systems, and atmospheric world into a publicly playable experience.",
+      technicalImplementation: "Unreal Engine 5 gameplay systems in Blueprints with supplementary C++, supported by Blender and ZBrush modeling, Substance 3D Painter textures, MetaHuman costume fitting, and performance-aware asset preparation.",
+      result: "My second independent Early Access release, following Swan in Lake. Available for mobile and PC on itch.io and still in active development, combining original characters, gameplay systems, and an atmospheric world.",
     },
     gallery: [
       {
         src: "/projects/gallery/nowhere-beta-spider.jpg",
         alt: "A black cat encountering the Spider Monster through a doorway",
-        caption: "Early Access (Beta) — Spider Monster encounter",
+        caption: "Early Access (Beta)  -  Spider Monster encounter",
       },
       {
         src: "/projects/gallery/nowhere-cat-candle.webp",
@@ -152,6 +152,7 @@ const projectCatalog: Project[] = [
   {
     slug: "swan-in-lake",
     title: "Swan in Lake",
+    releaseLabel: "First independent Early Access release · PC",
     models: [
       {
         name: "Nymph / Odette",
@@ -163,13 +164,13 @@ const projectCatalog: Project[] = [
     shortDescription:
       "A chain-of-choices game where Odette gathers memories and decides whether to leave the lake.",
     overview: [
-      "In a quiet forest, memories, dreams, and values become links in a visible chain. The completed chain leads Odette toward one of two endings—leaving for an uncertain future or remaining with those bound to the lake.",
+      "In a quiet forest, memories, dreams, and values become links in a visible chain. The completed chain leads Odette toward one of two endings - leaving for an uncertain future or remaining with those bound to the lake.",
     ],
     thumbnail: "/projects/swan-thumb.webp",
     thumbnailAlt: "Collage of Odette, a swan figure, and a blue illustrated lake",
     gameplayMedia: "/projects/swan-gameplay.webp",
     gameplayAlt: "Close-up of Odette against a surreal blue lake landscape",
-    developmentPeriod: "2021—2026",
+    developmentPeriod: "2021 - 2026",
     engine: "3D PC game",
     technologies: [
       "Narrative Design",
@@ -185,10 +186,10 @@ const projectCatalog: Project[] = [
       "Original character and feather-costume pipeline",
     ],
     breakdown: {
-      challenge: "Turn a personal decision about leaving home into a playable chain of memories—not a dialogue menu.",
+      challenge: "Turn a personal decision about leaving home into a playable chain of memories - not a dialogue menu.",
       whatIBuilt: "A forest journey where found memories and values form a visible chain leading to two endings.",
       technicalImplementation: "Original character, feather costume, animation, and branching progression built for a 3D PC game.",
-      result: "A playable autobiographical work about migration, memory, and the choice to leave.",
+      result: "My first independent Early Access release, preceding Nowhere, Now Here. A playable autobiographical work about migration, memory, and the choice to leave, available on itch.io and still in development.",
     },
     gallery: [
       {
@@ -199,12 +200,12 @@ const projectCatalog: Project[] = [
       {
         src: "/projects/gallery/swan-lake.webp",
         alt: "A swan crossing a still lake beneath narrative text",
-        caption: "Ending I — Odette remains beside the lake",
+        caption: "Ending I  -  Odette remains beside the lake",
       },
       {
         src: "/projects/gallery/swan-leave-ending.jpg",
         alt: "The alternate ending where Odette leaves the lake to pursue her dream",
-        caption: "Ending II — Odette leaves to follow her dream",
+        caption: "Ending II  -  Odette leaves to follow her dream",
       },
       {
         src: "/projects/gallery/swan-journey.webp",
@@ -230,7 +231,7 @@ const projectCatalog: Project[] = [
     slug: "faces-within-the-wheel",
     title: "Faces within the Wheel",
     shortDescription:
-      "Winner — Best Animation at the Kraken International Film Festival, Autumn 2025. A looping gameplay-derived work of unstable bodies and morphing identities.",
+      "Winner  -  Best Animation at the Kraken International Film Festival, Autumn 2025. A looping gameplay-derived work of unstable bodies and morphing identities.",
     overview: [
       "The work begins as a game space but is presented as a single-channel looping video assembled from recorded gameplay. Rather than moving toward a conventional win state, it follows bodies that split, multiply, and morph through unstable environments.",
       "Eunchae Won produced the game, creature modeling, rigging, animation, sound, gameplay recording, and final video. The work won Best Animation at the Kraken International Film Festival, Autumn 2025.",
@@ -246,13 +247,13 @@ const projectCatalog: Project[] = [
     keyFeatures: [
       "Single-channel looping work built from gameplay capture",
       "Original character morphing, animation, and sound",
-      "Winner — Best Animation, Kraken International Film Festival 2025",
+      "Winner  -  Best Animation, Kraken International Film Festival 2025",
     ],
     breakdown: {
       challenge: "Build a coherent moving-image work from a game space designed around unstable bodies, transformation, and repetition rather than a conventional win state.",
       whatIBuilt: "The complete real-time work: game space, creatures, body-morph sequences, rigging, animation, sound, gameplay recording, and final looping video.",
       technicalImplementation: "Original 3D creature modeling and rigging, animated transformations, real-time scene production, gameplay capture, sound construction, and single-channel video editing.",
-      result: "Winner — Best Animation, Kraken International Film Festival, Autumn 2025, with the official festival listing naming Eunchae Won as director.",
+      result: "Winner  -  Best Animation, Kraken International Film Festival, Autumn 2025, with the official festival listing naming Eunchae Won as director.",
     },
     gallery: [
       {
@@ -277,13 +278,13 @@ const projectCatalog: Project[] = [
       },
     ],
     recognition: {
-      title: "Winner — Best Animation",
+      title: "Winner  -  Best Animation",
       organization: "Kraken International Film Festival",
       date: "Autumn 2025",
       image: "/projects/gallery/faces-kraken-selection.webp",
       imageAlt: "Official Selection laurel for Kraken International Film Festival, Autumn 2025",
       sourceUrl: "https://www.krakenfilmfest.com/autumn-2025-winners",
-      sourceLabel: "Official proof · Faces within the Wheel — Best Animation",
+      sourceLabel: "Official proof · Faces within the Wheel  -  Best Animation",
     },
     videoUrl: "https://youtu.be/vZ_Cf_vFcvo",
     accent: "coral",
@@ -312,7 +313,7 @@ const projectCatalog: Project[] = [
     ],
     breakdown: {
       challenge: "Preserve the relationship between an improvised forest performance and its digital reinterpretation across two synchronized video channels.",
-      whatIBuilt: "A live-action performance channel and a corresponding animation channel populated by five original digital creatures representing the work's five roles.",
+      whatIBuilt: "My contribution to this collaborative work included five original digital creatures, retargeting and animation, and participation as a performer. The final work combines live-action performance and a corresponding animation channel.",
       technicalImplementation: "Recorded performer movement was captured, retargeted to 3D characters in Blender, refined through character animation, and synchronized with the live-performance edit.",
       result: "A dual-channel work in which physical gesture and digital embodiment remain visible together rather than one replacing the other.",
     },
@@ -349,7 +350,7 @@ const projectCatalog: Project[] = [
     slug: "cycle",
     title: "Cycle",
     shortDescription:
-      "A 3D game about escape and return—entering another world to outrun routine, only to find repetition waiting there too.",
+      "A 3D game about escape and return - entering another world to outrun routine, only to find repetition waiting there too.",
     overview: [
       "Cycle reflects on escape and return: the player enters a game to flee powerless routines, only to encounter repetition once more. Its characters operate as fragments of the self and mirrors of society, turning the journey into a meditation on hardship and transformation.",
       "Built in Unity with real-world map data, the game shifts familiar geography into a surreal space. By stepping into another character's gaze, the player is invited to test whether a change in perspective can create a path toward freedom.",
@@ -381,7 +382,7 @@ const projectCatalog: Project[] = [
     slug: "hopeless-butterfly",
     title: "Hopeless Butterfly",
     shortDescription:
-      "A 2D/3D PC game and physical interface that turns the wish to transform—and the frustration of being unable to—into play.",
+      "A 2D/3D PC game and physical interface that turns the wish to transform - and the frustration of being unable to - into play.",
     overview: [
       "The Unity-based game moves through four stages of transformation: larva, 2D butterfly, muscle fly, and flower-fly. Clearing a stage promises escape from boredom and melancholy, yet each transformation leads to another form of helplessness rather than a final release.",
       "A handmade cocoon controller carries that emotional condition into the player's body. Its awkward form and limited controls resist familiar ideas of mastery and efficiency, placing the player between the possibility of transformation and the restriction of being unable to move forward.",
@@ -400,7 +401,7 @@ const projectCatalog: Project[] = [
       "Exhibited at Kinemathek Karlsruhe in 2022",
     ],
     breakdown: {
-      challenge: "Express the desire to transform—and the frustration of being unable to—through both on-screen play and the player's physical actions.",
+      challenge: "Express the desire to transform - and the frustration of being unable to - through both on-screen play and the player's physical actions.",
       whatIBuilt: "A four-stage 2D/3D transformation game and a handmade cocoon controller whose awkward form makes restriction part of the experience.",
       technicalImplementation: "Unity and C# gameplay across four visual forms, combined with physical-computing input, custom controller fabrication, animation, and sound.",
       result: "An interactive game and physical interface exhibited at Kinemathek Karlsruhe in 2022.",
@@ -429,7 +430,7 @@ const projectCatalog: Project[] = [
     ],
     videoUrl: "https://www.youtube.com/watch?v=csbaT66bSg4&t=6s",
     videos: [
-      { label: "Watch · Stage 1 — Larva", url: "https://youtu.be/csbaT66bSg4" },
+      { label: "Watch · Stage 1  -  Larva", url: "https://youtu.be/csbaT66bSg4" },
       { label: "Watch · Stage 2", url: "https://youtu.be/TxwjZpOw71Q" },
       { label: "Watch · Stage 3", url: "https://youtu.be/suG1WWgUMxo" },
       { label: "Watch · Stage 4", url: "https://youtu.be/tEIFbsrvv8Y" },

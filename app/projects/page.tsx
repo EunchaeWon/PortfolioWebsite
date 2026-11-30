@@ -33,17 +33,19 @@ export default function ProjectsPage() {
       <main>
         <section className="projects-section" id="projects">
           <Reveal className="section-intro">
-            <p className="eyebrow">Selected work / {String(projects.length).padStart(2, "0")}</p>
+            <p className="eyebrow">Featured work / {String(projects.length).padStart(2, "0")} · Full archive / 10 projects</p>
             <div className="section-heading-row">
               <h2>Selected Projects</h2>
               <p>
-                Games and digital works developed independently from programming
-                and systems to 3D art, animation, and presentation.
+                Independent games, collaborative performance, and digital works.
+                Original 3D art, animation, gameplay, and presentation, with my
+                contribution and each project&apos;s current stage identified.
               </p>
             </div>
           </Reveal>
 
           <a className="studies-jump" href="#animation-studies">Animation &amp; process ↓</a>
+          <Link className="studies-jump" href="/archive">Drawing, painting &amp; photography archive ↗</Link>
 
           <div className="projects-list">
             {projects.map((project, index) => (
@@ -60,7 +62,7 @@ export default function ProjectsPage() {
 
       <footer className="projects-footer">
         <span>© 2026 Eunchae Won</span>
-        <span>Designed for play · Built with Next.js</span>
+        <span>Designed for play · Website developed with AI assistance</span>
         <Link href="/#top">Back to home ↑</Link>
       </footer>
     </>
